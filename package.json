@@ -1,0 +1,25 @@
+{
+  "name": "weatheragent",
+  "version": "1.0.0",
+  "description": "AGENT THAT UPDATE ABOUT WEATHER",
+  "keywords": [
+    "Weather",
+    "Run",
+    "Blood"
+  ],
+  "homepage": "https://github.com/adit1611/SunWeather#readme",
+  "bugs": {
+    "url": "https://github.com/adit1611/SunWeather/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adit1611/SunWeather.git"
+  },
+  "license": "ISC",
+  "author": "FireAdityaStar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm start sun"
+  }
+}
