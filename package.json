@@ -21,5 +21,8 @@
   "main": "index.js",
   "scripts": {
     "test": "npm start sun"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0"
   }
 }
